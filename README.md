@@ -1,6 +1,7 @@
 # SimpleGETEndpoint
 
 Spring Boot REST API for product lookup by SKU.
+![CI](https://github.com/YaminiNallabouthula/SimpleGETEndpoint/actions/workflows/ci.yml/badge.svg)
 
 ## Features
 - GET /api/v1/products/{sku}

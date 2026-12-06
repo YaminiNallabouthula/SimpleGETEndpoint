@@ -18,5 +18,12 @@ Java 21, Spring Boot 3, Maven, H2, Caffeine, springdoc-openapi
 mvn spring-boot:run
 Then open http://localhost:8080/swagger-ui.html
 
+## Run with Docker
+```bash
+docker build -t simple-get-endpoint .
+docker run -p 8080:8080 simple-get-endpoint
+```
+Then open http://localhost:8080/swagger-ui.html
+
 ## Example
 GET /api/v1/products/SKU-123
